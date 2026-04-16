@@ -1,0 +1,21 @@
+:root {
+  --brand-dark: #102542;
+  --brand-mid: #2563eb;
+  --brand-light: #eef5ff;
+  --accent: #f59e0b;
+  --text-dark: #1e293b;
+  --surface: #ffffff;
+}
+body { background-color: #f7f9fc; color: var(--text-dark); font-family: Arial, sans-serif; }
+.navbar { background: linear-gradient(90deg, var(--brand-dark), var(--brand-mid)); }
+.hero-section { background: linear-gradient(135deg, var(--brand-light), #ffffff); border-bottom: 1px solid #d9e6ff; padding: 80px 0; }
+.hero-section h1 { font-weight: 700; }
+.custom-card { border: 1px solid #dbe7ff; border-radius: 18px; overflow: hidden; box-shadow: 0 8px 22px rgba(31, 58, 95, 0.10); transition: transform 0.3s ease, box-shadow 0.3s ease; background-color: var(--surface); }
+.custom-card:hover { transform: translateY(-6px); box-shadow: 0 12px 28px rgba(31, 58, 95, 0.16); }
+.custom-card img { height: 250px; object-fit: cover; background-color: #ffffff; }
+.highlight-section { background-color: var(--brand-light); border-radius: 18px; padding: 35px; margin-top: 40px; }
+.price-badge { background-color: var(--accent); color: #111827; font-weight: 700; padding: 6px 12px; border-radius: 999px; }
+.contact-form { background-color: var(--surface); border: 1px solid #dbe7ff; border-radius: 16px; padding: 24px; }
+.btn-primary { background-color: var(--brand-mid); border-color: var(--brand-mid); }
+.btn-primary:hover { background-color: var(--brand-dark); border-color: var(--brand-dark); }
+.site-footer { border-top: 1px solid #dbe7ff; background-color: #fff; padding: 35px 0; }
